@@ -1,0 +1,6 @@
+.venv/
+local.settings.json
+azurite-data/
+azurite.log
+func.log
+__pycache__/
